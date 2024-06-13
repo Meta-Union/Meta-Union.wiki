@@ -20,20 +20,20 @@ This means that admin and owner are meant at the same time.
 # FAQ
 ## What should a staff member do? What is the main task/goal?
 ### 1. Player interaction
-You should **always** help new people on the server as much as possible, ask them if they need help, engage with them in any way possible and just be friendly wherever possible. Also don’t just try and force yourself onto them, instead ask if you can join them on their journey and give them a hand.
+You should **always** help new people on the server as much as possible, ask them if they need help, engage with them in any way possible and just be friendly wherever possible. Also don't just try and force yourself onto them, instead ask if you can join them on their journey and give them a hand.
 
-On survival based servers it is advised that you **do not** just pour resources on the new person as that discourages them instead of encouraging them to stay. It’s basically making the progress that you’re giving them meaningless as they had no chance of building up the same emotional bond to the progress as you have, so please don’t do that. Furthermore you should ideally go to them and help them get started or at least talk to them in chat, engage with them, ask them small talk questions and if they want to join your town, if they want to start their own town, if they want help from you and all such questions.
+On survival based servers it is advised that you **do not** just pour resources on the new person as that discourages them instead of encouraging them to stay. It's basically making the progress that you're giving them meaningless as they had no chance of building up the same emotional bond to the progress as you have, so please don't do that. Furthermore you should ideally go to them and help them get started or at least talk to them in chat, engage with them, ask them small talk questions and if they want to join your town, if they want to start their own town, if they want help from you and all such questions.
 
-On creative based servers it’s obviously helpful to engage with them as well, help them with builds and give constructive feedback. Once again, do not just build them a really pretty house as they’ll otherwise feel discouraged.
+On creative based servers it's obviously helpful to engage with them as well, help them with builds and give constructive feedback. Once again, do not just build them a really pretty house as they'll otherwise feel discouraged.
 
 ### 2. Moderation
 The second task which is equally as important: Keep the server safe, friendly and respectful!
 
 The following actions should be considered in this order: Ignoring, Muting, Kicking, Banning
-\\*FYI, muting someone does not prevent them from private messaging people. This is on purpose but you might have to inform the players that they have to `/ignore <user>` to stop receiving private messages.*
-If someone is breaking the rules, maybe even on purpose, you should first warn them and only then take action. Ideally the punishment is temporary and bans should only be used in circumstances 
 
-Before banning someone however, it’s ideal to contact a Moderator+. If nobody’s around and you think it’s justified to take action, you may do so. I may not agree with this statement for many things but in this case it's easier to ask for forgiveness than for permission. Don't hesitate too long
+*FYI, muting someone does not prevent them from private messaging people. This is on purpose but you might have to inform the players that they have to `/ignore <user>` to stop receiving private messages.*
+
+If someone is breaking the rules, maybe even on purpose, you should first warn them through chat and only take action if they continue. Ideally the punishment is temporary and bans should only be used in circumstances where nothing else works. Before banning someone it's also ideal to contact a Moderator+. If nobody's around and you think it's justified to take action, you may do so. I may not agree with this statement for many things but in this case it's easier to ask for forgiveness than for permission. If you think you are preventing harm from the server or the community, just act and don't hesitate! Players can still be unbanned, actions can be reverted but if we leave a bad impression on players, that could have more consequences than banning one person.
 
 ## How do I grant or take the Builder rank?
 Support+ can grant the builder rank to people by using the following command: `/promote builder <user>`
@@ -46,4 +46,4 @@ On the builders server you should only promote people that have gone through the
 
 On the creative server you should first make sure that someone is a builder on the builders server before also giving them the builder rank on the creative server. Unfortunately these two servers can't be synced for security reasons, I know it would make life easier but security is taken very seriously on the Meta-Union network.
 
-Granting the builder rank on the creative server will give them the ability to claim plots in the collab world for free and it also grants access to tools such as Arceon, MetaBrushes and Axiom. Builders on creative can also trust others in the collab world, which will allow the other person to build and use their usual tools on it, trusting does not include the ability to use tools such as Arceon or MetaBrushes, that’s still reserved to builders only.
+Granting the builder rank on the creative server will give them the ability to claim plots in the collab world for free and it also grants access to tools such as Arceon, MetaBrushes and Axiom. Builders on creative can also trust others in the collab world, which will allow the other person to build and use their usual tools on it, trusting does not include the ability to use tools such as Arceon or MetaBrushes, that's still reserved to builders only.
