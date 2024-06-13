@@ -5,7 +5,7 @@ Any command arguments that are in \<pointy brackets\> are considered mandatory/r
 Any command arguments that are in [square brackets] are considered optional/not required so can leave them out and the command will still work but potentially with another outcome than if you were using it.
 
 Example:
-'/tp \<user1\> [user2]' - Here user1 is mandatory, so just using '/tp' will do nothing as it's lacking a mandatory argument. However you can use '/tp Folas1337' which will teleport yourself to Folas1337. You can also use '/tp Folas1338 Folas1337' which would teleport Folas1338 to Folas1337.
+`/tp <user1> [user2]` - Here user1 is mandatory, so just using `/tp` will do nothing as it's lacking a mandatory argument. However you can use `/tp Folas1337` which will teleport yourself to Folas1337. You can also use `/tp Folas1338 Folas1337` which would teleport Folas1338 to Folas1337.
 So leaving user2 empty will assume that **you** want to teleport to user1 while giving two users will assume that user1 gets teleported to user2.
 
 ## Rank references
@@ -19,11 +19,11 @@ This means that admin and owner are meant at the same time.
 
 # FAQ
 ## How do I grant or take the Builder rank?
-Support+ can grant the builder rank to people by using the following command: '/promote builder \<user\>'
+Support+ can grant the builder rank to people by using the following command: `/promote builder <user>`
 
-Support+ can take the builder rank from people by using the following command: '/demote builder \<user\>'
+Support+ can take the builder rank from people by using the following command: `/demote builder <user>`
 
-*Note to self: Create a command that lets you check if someone's a builder, like '/checkrank builder \<user\>'*
+*Note to self: Create a command that lets you check if someone's a builder, like `/checkrank builder <user>`*
 
 On the builders server you should only promote people that have gone through the application process and have been reviewed properly. Please never give out the builder rank without a previous application, we might otherwise have to take action against you as the builder rank is really powerful and thus treated really carefully by all of us.
 
