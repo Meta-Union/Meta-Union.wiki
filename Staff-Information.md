@@ -47,3 +47,11 @@ On the builders server you should only promote people that have gone through the
 On the creative server you should first make sure that someone is a builder on the builders server before also giving them the builder rank on the creative server. Unfortunately these two servers can't be synced for security reasons, I know it would make life easier but security is taken very seriously on the Meta-Union network.
 
 Granting the builder rank on the creative server will give them the ability to claim plots in the collab world for free and it also grants access to tools such as Arceon, MetaBrushes and Axiom. Builders on creative can also trust others in the collab world, which will allow the other person to build and use their usual tools on it, trusting does not include the ability to use tools such as Arceon or MetaBrushes, that's still reserved to builders only.
+
+# Commands
+## Network Wide
+### Support+
+- `/ban <user> <time> [reason]
+  - Time is written like 6h for 6 hours or 30m for 30 minutes.
+  - Time is limited to 6 hours at most
+  - A reason should always be given and describe in a few words why the action was taken!
