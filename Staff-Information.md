@@ -8,7 +8,7 @@ Example:
 So leaving user2 empty will assume that **you** want to teleport to user1 while giving two users will assume that user1 gets teleported to user2.
 
 ## Rank references
-Whenever a rank is followed by a plus sign, that means that the rank itself and all above it are meant.
+Whenever a rank is followed by a plus sign, that means the rank itself and all above it are meant.
 
 Example 1: Support+
 This means that support, moderator, admin and owner are all meant at the same time.
@@ -24,3 +24,4 @@ Support+ can take the builder rank from people by using the following command: '
 On the builders server you should only promote people that have gone through the application process and have been reviewed properly. Please never give out the builder rank without a previous application, we might otherwise have to take action against you as the builder rank is really powerful and thus treated really carefully by all of us.
 
 On the creative server you should first make sure that someone is a builder on the builders server before also giving them the builder rank on the creative server. Unfortunately these two servers can't be synced for security reasons, I know it would make life easier but security is taken very seriously on the Meta-Union network.
+Granting the builder rank on the creative server will give them the ability to claim plots in the collab world for free and it also grants access to tools such as Arceon, MetaBrushes and Axiom. Builders on creative can also trust others in the collab world, which will allow the other person to build and use their usual tools on it, trusting does not include the ability to use tools such as Arceon or MetaBrushes, that’s still reserved to builders only.
