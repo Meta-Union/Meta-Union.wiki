@@ -51,7 +51,43 @@ Granting the builder rank on the creative server will give them the ability to c
 # Commands
 ## Network Wide
 ### Support+
-* `/ban <user> <time> [reason]`
-  - Time is written like 6h for 6 hours or 30m for 30 minutes.
+- `/ban <user> <time> [reason]`
+  - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
   - Time is limited to 6 hours at most
   - A reason should always be given and describe in a few words why the action was taken!
+- `/ipban <user> <time> [reason]`
+  - This can be useful when a user keeps logging on with alts but should be avoided as much as possible.
+  - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
+  - Time is limited to 6 hours at most
+  - A reason should always be given and describe in a few words why the action was taken!
+- `/mute <user> <time> [reason]`
+  - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
+  - Time is limited to 6 hours at most
+  - A reason should always be given and describe in a few words why the action was taken!
+- `/ipmute <user> <time> [reason]`
+  - This can be useful when a user keeps logging on with alts but should be avoided as much as possible.
+  - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
+  - Time is limited to 6 hours at most
+  - A reason should always be given and describe in a few words why the action was taken!
+- `/warn <user> [time] <reason>`
+  - This will be shown to the player you are warning!
+  - Useful command for keeping track of a player's behavior. This way we can see if someone keeps misbehaving and might need a harsher punishment.
+  - Warnings are unlimited in time by default, not sure why you'd make it any shorter.
+  - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
+- `/kick <user> [reason]`
+  - This kicks a user from the entire network but they can obviously simply reconnect.
+  - A reason should always be given and describe in a few words why the action was taken!
+- `/banlist`
+  - Gives you a list of bans
+- `/warnlist`
+  - Gives you a list of warnings
+- `/history <user> [page]`
+  - Shows the history of a user
+  - Helpful to check before warning someone, so you know how many punishments they have received previously.
+  - The more punishments they have had previously, the harder the following punishment can/should be.
+- `/warns <user> [page]`
+  - Shows the warnings a user has received.
+  - Similar things apply as with `/history`
+- `/blame <user> [page]`
+  - Shows the actions a user has enforced
+  - Example: `/blame Folas1337` shows what warnings and other punishments I've handed out recently.
