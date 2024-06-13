@@ -19,7 +19,9 @@ This means that admin and owner are meant at the same time.
 # FAQ
 ## How do I grant or take the Builder rank?
 Support+ can grant the builder rank to people by using the following command: '/promote builder <user>'
+
 Support+ can take the builder rank from people by using the following command: '/demote builder <user>'
+
 *Note to self: Create a command that lets you check if someone's a builder, like '/checkrank builder <user>'*
 
 On the builders server you should only promote people that have gone through the application process and have been reviewed properly. Please never give out the builder rank without a previous application, we might otherwise have to take action against you as the builder rank is really powerful and thus treated really carefully by all of us.
