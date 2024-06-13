@@ -51,7 +51,7 @@ Granting the builder rank on the creative server will give them the ability to c
 # Commands
 ## Network Wide
 ### Support+
-- `/ban <user> <time> [reason]
+* `/ban <user> <time> [reason]`
   - Time is written like 6h for 6 hours or 30m for 30 minutes.
   - Time is limited to 6 hours at most
   - A reason should always be given and describe in a few words why the action was taken!
