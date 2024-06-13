@@ -55,20 +55,14 @@ Granting the builder rank on the creative server will give them the ability to c
   - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
   - Time is limited to 6 hours at most
   - A reason should always be given and describe in a few words why the action was taken!
-- `/ipban <user> <time> [reason]`
-  - This can be useful when a user keeps logging on with alts but should be avoided as much as possible.
-  - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
-  - Time is limited to 6 hours at most
-  - A reason should always be given and describe in a few words why the action was taken!
+- `/unban <user>`
+  - Hopefully self-explanatory
 - `/mute <user> <time> [reason]`
   - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
   - Time is limited to 6 hours at most
   - A reason should always be given and describe in a few words why the action was taken!
-- `/ipmute <user> <time> [reason]`
-  - This can be useful when a user keeps logging on with alts but should be avoided as much as possible.
-  - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
-  - Time is limited to 6 hours at most
-  - A reason should always be given and describe in a few words why the action was taken!
+- `/unmute <user>`
+  - Yup, exactly what you are expecting...
 - `/warn <user> [time] <reason>`
   - This will be shown to the player you are warning!
   - Useful command for keeping track of a player's behavior. This way we can see if someone keeps misbehaving and might need a harsher punishment.
@@ -91,3 +85,12 @@ Granting the builder rank on the creative server will give them the ability to c
 - `/blame <user> [page]`
   - Shows the actions a user has enforced
   - Example: `/blame Folas1337` shows what warnings and other punishments I've handed out recently.
+- `/sc [message]`
+  - Command to send a message in staff chat.
+  - If no message is provided, you switch to staff chat and any message you type from then on, will go straight to staff chat.
+  - You can switch back by using `/global`
+- `/server <serverName>`
+  - This command bypasses the queue but should only be used if necessary for some moderation reason.
+
+### Moderator+
+As a moderator all previous commands apply but ones that were time-limited for support, can be permanent for you. If no time is provided, they are permanent by default. So something like `/ban Folas1337` would ban Folas1337 permanently without even giving a reason which you shouldn't do but this is just an example.
