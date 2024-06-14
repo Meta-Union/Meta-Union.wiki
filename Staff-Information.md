@@ -1,5 +1,5 @@
-# Preamble
-## Command Arguments
+# #Preamble
+## +Command Arguments
 Any command arguments that are in \<pointy brackets\> are considered mandatory/required so you have to use them for the command to work at all.
 
 Any command arguments that are in [square brackets] are considered optional/not required so can leave them out and the command will still work but potentially with another outcome than if you were using it.
@@ -8,7 +8,7 @@ Example:
 `/tp <user1> [user2]` - Here user1 is mandatory, so just using `/tp` will do nothing as it's lacking a mandatory argument. However you can use `/tp Folas1337` which will teleport yourself to Folas1337. You can also use `/tp Folas1338 Folas1337` which would teleport Folas1338 to Folas1337.
 So leaving user2 empty will assume that **you** want to teleport to user1 while giving two users will assume that user1 gets teleported to user2.
 
-## Rank references
+## +Rank references
 Whenever a rank is followed by a plus sign, that means the rank itself and all above it are meant.
 
 Example 1: Support+
@@ -17,9 +17,9 @@ This means that support, moderator, admin and owner are all meant at the same ti
 Example 2: Admin+
 This means that admin and owner are meant at the same time.
 
-# FAQ
-## What should a staff member do? What is the main task/goal?
-### 1. Player interaction
+# #FAQ
+## +What should a staff member do? What is the main task/goal?
+### -1. Player interaction
 You should **always** help new people on the server as much as possible, ask them if they need help, engage with them in any way possible and just be friendly wherever possible. Also don't just try and force yourself onto them, instead ask if you can join them on their journey and give them a hand.
 
 On survival based servers it is advised that you **do not** just pour resources on the new person as that discourages them instead of encouraging them to stay. It's basically making the progress that you're giving them meaningless as they had no chance of building up the same emotional bond to the progress as you have, so please don't do that. Furthermore you should ideally go to them and help them get started or at least talk to them in chat, engage with them, ask them small talk questions and if they want to join your town, if they want to start their own town, if they want help from you and all such questions.
