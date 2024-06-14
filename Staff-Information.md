@@ -36,11 +36,11 @@ The following actions should be considered in this order: Ignoring, Muting, Kick
 If someone is breaking the rules, maybe even on purpose, you should first warn them through chat and only take action if they continue. Ideally the punishment is temporary and bans should only be used in circumstances where nothing else works. Before banning someone it's also ideal to contact a Moderator+. If nobody's around and you think it's justified to take action, you may do so. I may not agree with this statement for many things but in this case it's easier to ask for forgiveness than for permission. If you think you are preventing harm from the server or the community, just act and don't hesitate! Players can still be unbanned, actions can be reverted but if we leave a bad impression on players, that could have more consequences than banning one person.
 
 ## How do I grant or take the Builder rank?
-Support+ can grant the builder rank to people by using the following command: `/promote builder <user>`
+Support+ can grant the builder rank to users by using the following command: `/promote builder <user>`
 
-Support+ can take the builder rank from people by using the following command: `/demote builder <user>`
+Support+ can take the builder rank from users by using the following command: `/demote builder <user>`
 
-*Note to self: Create a command that lets you check if someone's a builder, like `/checkrank builder <user>`*
+Support+ can check the ranks of a user by using the following command: `/checkrank <user>`
 
 On the builders server you should only promote people that have gone through the application process and have been reviewed properly. Please never give out the builder rank without a previous application, we might otherwise have to take action against you as the builder rank is really powerful and thus treated really carefully by all of us.
 
