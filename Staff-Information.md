@@ -151,12 +151,18 @@ These commands only apply to the survival server.
   - More details can be found [here](https://modrinth.com/plugin/entitydetection)
 - `/acinfo <user>`
   - Let's you see a user's AngelChest location
+
+### Moderator+
+> [!CAUTION]
+> Only use teleportation if necessary! It is not meant for your convenience, only for moderation purposes and **NOTHING** else!
+
 - `/gm 3`
   - Puts you into spectator mode
-  - While in spectator mode, you can hit 0-9 on the keyboard and then teleport with the menu that pops up to those people. Please only do this if really necessary and avoid teleportation as much as necessary but still use it if required!
+  - While in spectator mode, you can hit 0-9 on the keyboard and then teleport with the menu that pops up to those people.
 - `/gm 0`
   - Puts you into survival mode
 - `/town spawn`
   - Teleports you back to your own town's spawn
-  - You are not allowed to abuse this to get around faster, only for moderation purposes!
-- You can teleport to locations of `/detect search ...` mentioned 
+- You can teleport to locations of `/detect search ...` mentioned in the Support+ section by clicking on them
+
+## Creative Only
