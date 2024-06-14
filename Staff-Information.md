@@ -50,6 +50,9 @@ Granting the builder rank on the creative server will give them the ability to c
 
 # Commands
 ## Network Wide
+
+Network Wide technically means they are proxy commands, so no matter what server you are on, these commands will always work.
+
 ### Support+
 - `/ban <user> <time> [reason]`
   - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
@@ -84,13 +87,76 @@ Granting the builder rank on the creative server will give them the ability to c
   - Similar things apply as with `/history`
 - `/blame <user> [page]`
   - Shows the actions a user has enforced
-  - Example: `/blame Folas1337` shows what warnings and other punishments I've handed out recently.
-- `/sc [message]`
-  - Command to send a message in staff chat.
-  - If no message is provided, you switch to staff chat and any message you type from then on, will go straight to staff chat.
-  - You can switch back by using `/global`
+  - Example: `/blame Folas1337` shows what warnings and other punishments Folas1337 has handed out recently.
 - `/server <serverName>`
   - This command bypasses the queue but should only be used if necessary for some moderation reason.
 
 ### Moderator+
+
 As a moderator all previous commands apply but ones that were time-limited for support, can be permanent for you. If no time is provided, they are permanent by default. So something like `/ban Folas1337` would ban Folas1337 permanently without even giving a reason which you shouldn't do but this is just an example.
+
+## Server Wide
+
+Server Wide means these commands will work on all the "regular servers", as of writing this that means lobby1, survival1, creative1 and builders1!
+
+*Lobby2 is only a backup server which is why it's not counted as a "regular server"*
+
+### Support+
+
+- `/sc [message]`
+  - Command to send a message in staff chat.
+  - If no message is provided, you switch to staff chat and any message you type from then on, will go straight to staff chat.
+  - You can switch back by using `/global`
+- `/tps`
+  - TPS stands for "Ticks Per Second"
+  - Should mainly be used to identify server lag
+  - More explanation in the section below
+- `mspt`
+  - MSPT stands for "MilliSeconds Per Tick"
+  - Same as the `/tps` command, only a little more in-depth
+  - More explanation in the section below
+- `/tp <user1> [user2]`
+  - **Does not apply to survival!**
+  - Teleports yourself to user1 if user2 is **not** provided
+  - Teleports user1 to user2 if both arguments are provided
+
+### Moderator+
+- `/invsee <user>`
+  - Allows you to see a user's inventory
+  - You can not edit the inventory however, only see its contents
+- `/ar now <time>`
+  - Restarts the server after a certain time (in seconds)
+  - Example: `/ar now 300` restarts the server in 5 minutes
+- `/whitelist on`
+  - This should only be used when there's something broken on a server or perhaps a dupe's become publicly known and everyone's using it. In situations like these you can turn on the whitelist.
+  - Support+ can still join the server, even when they’re not on the whitelist - this is handled through permissions!
+- `/whitelist off`
+  - Obviously turns the whitelist off again, don't forget to do this once you have fixed what you avoided through turning on the whitelist ;)
+- `/minecraft:kick <user>`
+  - This kicks a user from the server you are on.
+  - Normally this results in the user being kicked to lobby1, if however someone is kicked from lobby1, they get sent to lobby2.
+  - This can be used if you turned on the whitelist and want to kick the people still left on the server by using `/minecraft:kick @a` which kicks all current players on the server.
+
+## Survival Only
+
+These commands only apply to the survival server.
+
+### Support+
+- `/detect search <monster/passive/misc/block/tile/entity/all/type>`
+  - This command is good for troubleshooting lag which might come from a lot of entities.
+  - It searches for the chunks with the most of whatever you have provided.
+  - Support can only get a list to look at. Only Moderator+ can teleport to the locations.
+  - If you know how to use it, that's great but I won't try to explain how it works in detail and you are not required to understand in general.
+  - Here is an example of an output and what it looks like, if that helps: ![image](https://github.com/Meta-Union/Meta-Union/assets/39222968/64a71224-df36-426a-b1a0-8eaad16052fb)
+  - More details can be found [here](https://modrinth.com/plugin/entitydetection)
+- `/acinfo <user>`
+  - Let's you see a user's AngelChest location
+- `/gm 3`
+  - Puts you into spectator mode
+  - While in spectator mode, you can hit 0-9 on the keyboard and then teleport with the menu that pops up to those people. Please only do this if really necessary and avoid teleportation as much as necessary but still use it if required!
+- `/gm 0`
+  - Puts you into survival mode
+- `/town spawn`
+  - Teleports you back to your own town's spawn
+  - You are not allowed to abuse this to get around faster, only for moderation purposes!
+- You can teleport to locations of `/detect search ...` mentioned 
