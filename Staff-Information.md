@@ -1,5 +1,5 @@
-# # Preamble
-## + Command Arguments
+# Preamble
+## Command Arguments
 Any command arguments that are in \<pointy brackets\> are considered mandatory/required so you have to use them for the command to work at all.
 
 Any command arguments that are in [square brackets] are considered optional/not required so can leave them out and the command will still work but potentially with another outcome than if you were using it.
@@ -8,7 +8,7 @@ Example:
 `/tp <user1> [user2]` - Here user1 is mandatory, so just using `/tp` will do nothing as it's lacking a mandatory argument. However you can use `/tp Folas1337` which will teleport yourself to Folas1337. You can also use `/tp Folas1338 Folas1337` which would teleport Folas1338 to Folas1337.
 So leaving user2 empty will assume that **you** want to teleport to user1 while giving two users will assume that user1 gets teleported to user2.
 
-## +Rank references
+## Rank references
 Whenever a rank is followed by a plus sign, that means the rank itself and all above it are meant.
 
 Example 1: Support+
@@ -17,9 +17,9 @@ This means that support, moderator, admin and owner are all meant at the same ti
 Example 2: Admin+
 This means that admin and owner are meant at the same time.
 
-# #FAQ
-## +What should a staff member do? What is the main task/goal?
-### -1. Player interaction
+# FAQ
+## What should a staff member do? What is the main task/goal?
+### 1. Player interaction
 You should **always** help new people on the server as much as possible, ask them if they need help, engage with them in any way possible and just be friendly wherever possible. Also don't just try and force yourself onto them, instead ask if you can join them on their journey and give them a hand.
 
 On survival based servers it is advised that you **do not** just pour resources on the new person as that discourages them instead of encouraging them to stay. It's basically making the progress that you're giving them meaningless as they had no chance of building up the same emotional bond to the progress as you have, so please don't do that. Furthermore you should ideally go to them and help them get started or at least talk to them in chat, engage with them, ask them small talk questions and if they want to join your town, if they want to start their own town, if they want help from you and all such questions.
@@ -48,7 +48,10 @@ On the creative server you should first make sure that someone is a builder on t
 
 Granting the builder rank on the creative server will give them the ability to claim plots in the collab world for free and it also grants access to tools such as Arceon, MetaBrushes and Axiom. Builders on creative can also trust others in the collab world, which will allow the other person to build and use their usual tools on it, trusting does not include the ability to use tools such as Arceon or MetaBrushes, that's still reserved to builders only.
 
-# Commands
+# Commands and Permissions
+
+Here you will find a list of commands you can use and where you can use them as well as special permissions that you have on each "layer" (network / all servers / specific servers)
+
 ## Network Wide
 
 Network Wide technically means they are proxy commands, so no matter what server you are on, these commands will always work.
@@ -95,9 +98,9 @@ Network Wide technically means they are proxy commands, so no matter what server
 
 As a moderator all previous commands apply but ones that were time-limited for support, can be permanent for you. If no time is provided, they are permanent by default. So something like `/ban Folas1337` would ban Folas1337 permanently without even giving a reason which you shouldn't do but this is just an example.
 
-## Server Wide
+## All Servers
 
-Server Wide means these commands will work on all the "regular servers", as of writing this that means lobby1, survival1, creative1 and builders1!
+All command and permissions mentioned here will work on all the "regular servers", as of writing this that means lobby1, survival1, creative1 and builders1!
 
 *Lobby2 is only a backup server which is why it's not counted as a "regular server"*
 
@@ -107,14 +110,14 @@ Server Wide means these commands will work on all the "regular servers", as of w
   - Command to send a message in staff chat.
   - If no message is provided, you switch to staff chat and any message you type from then on, will go straight to staff chat.
   - You can switch back by using `/global`
-- `/tps`
+- `/spigot:tps`
   - TPS stands for "Ticks Per Second"
   - Should mainly be used to identify server lag
   - More explanation in the section below
 - `mspt`
   - MSPT stands for "MilliSeconds Per Tick"
-  - Same as the `/tps` command, only a little more in-depth
-  - More explanation in the section below
+  - Same as the `/spigot:tps` command, only a little more in-depth
+  - I will not give an explanation to this as it probably goes too deep into detail. If you want an explanation, you probably have to either find it yourself or ask Folas1337 ;)
 - `/tp <user1> [user2]`
   - **Does not apply to survival!**
   - Teleports yourself to user1 if user2 is **not** provided
@@ -139,7 +142,7 @@ Server Wide means these commands will work on all the "regular servers", as of w
 
 ## Survival Only
 
-These commands only apply to the survival server.
+These commands and permissions only apply to the survival server.
 
 ### Support+
 - `/detect search <monster/passive/misc/block/tile/entity/all/type>`
@@ -166,3 +169,57 @@ These commands only apply to the survival server.
 - You can teleport to locations of `/detect search ...` mentioned in the Support+ section by clicking on them
 
 ## Creative Only
+
+These commands and permissions only apply to the creative server
+
+### Support+
+- `/map hide`
+  - With this you can hide yourself on the map
+  - Pretty useful if you want to spy on what someone is doing without them knowing if they have the online map open
+- `/gm <0|1|2|3>`
+  - Allows you to switch gamemodes
+  - 0 is survival, 1 is creative, 2 is adventure and 3 is spectator
+- You have access to all WorldEdit commands, while regular users might have some small limitations here and there.
+
+### Moderator+
+- `/plot delete`
+  - While standing on a plot and using this command, you will delete the current plot and everything that was on it, basically resetting it to an untouched state.
+  - Very useful when you find inappropriate builds or see someone who's trying to lag the server and want to ruin their fun :) *Even though most ways of making the server lag are prevented but the nature of a sandbox game lets people have infinite options and ideas...*
+- `/money give <user> <amount> [reason]`
+  - Gives the user a certain amount of money (out of thin air)
+  - Can be used if you want someone you trust to be able to claim some more plots
+  - A reason can be stated and it will be shown to the user you are giving the money to
+- `/money take <user> <amount> [reason]`
+  - Takes a certain amount of money from a user
+  - Can be used if you want to punish someone, for example if they used alt accounts to send themselves money
+  - A reason can be stated and it will be shown to the user you are taking the money from
+- `/money set <user> <amount>`
+  - Sets a user's money to the given value
+
+## Lobby only
+### Support+
+
+- `/discordsrv unlink <user>`
+  - Please only use this if you verified the user's authenticity! Make sure you are 100% certain that the previous Minecraft user is the same as the new Minecraft user! When in doubt, do **not** unlink the user! Users should instead unlink their accounts themselves and you should only have to step in if that is not possible!
+  - Unlinks the given Minecraft user from their Discord user
+
+### Moderator+
+
+Moderator+ currently has no special permissions in the lobby
+
+# Technical Explanations
+## TPS
+
+If you are experiencing lag on the server and want to figure out if the server is lagging, you should first look into TPS which stands for Ticks Per Second.
+
+Here is an example output from `/spigot:tps`:
+
+![image](https://github.com/Meta-Union/Meta-Union/assets/39222968/9e0cb0f2-005b-49e9-8226-b6f3b9f8f497)
+
+You can see that the output is divided into 3 different groups of TPS for the last minute, the last 5 minutes and the last 15 minutes. So for the first line we had 17.99 TPS within the last 1 minute, we had 19.53 TPS within the last 5 minutes and 19.84 TPS within the last 15 minutes. So on average the TPS seems to be going down.
+
+If all 3 numbers are green, that means the server is experiencing little to no lag.
+
+If the numbers are showing up yellow, it is becoming a little worrying and potentially game affecting. You then want to keep an eye on the "last minute" value.
+
+If it is starting to show up red like in the last 2 lines of the screenshot, you should potentially get Folas1337 involved or ask the other staff members for help regarding the lag. It could also just be temporary but if it's still red after a minute, you should quite certainly get someone involved!
