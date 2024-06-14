@@ -170,7 +170,7 @@ These commands and permissions only apply to the survival server.
 
 ## Creative Only
 
-These commands and permissions only apply to the creative server
+These commands and permissions only apply to the creative server.
 
 ### Support+
 - `/map hide`
@@ -197,6 +197,9 @@ These commands and permissions only apply to the creative server
   - Sets a user's money to the given value
 
 ## Lobby only
+
+These commands and permissions only apply to the lobby server.
+
 ### Support+
 
 - `/discordsrv unlink <user>`
