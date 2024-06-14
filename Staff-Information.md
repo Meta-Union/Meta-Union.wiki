@@ -1,5 +1,5 @@
-# #Preamble
-## +Command Arguments
+# # Preamble
+## + Command Arguments
 Any command arguments that are in \<pointy brackets\> are considered mandatory/required so you have to use them for the command to work at all.
 
 Any command arguments that are in [square brackets] are considered optional/not required so can leave them out and the command will still work but potentially with another outcome than if you were using it.
