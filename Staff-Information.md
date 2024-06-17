@@ -35,6 +35,13 @@ The following actions should be considered in this order: Ignoring, Muting, Kick
 
 If someone is breaking the rules, maybe even on purpose, you should first warn them through chat and only take action if they continue. Ideally the punishment is temporary and bans should only be used in circumstances where nothing else works. Before banning someone it's also ideal to contact a Moderator+. If nobody's around and you think it's justified to take action, you may do so. I may not agree with this statement for many things but in this case it's easier to ask for forgiveness than for permission. If you think you are preventing harm from the server or the community, just act and don't hesitate! Players can still be unbanned, actions can be reverted but if we leave a bad impression on players, that could have more consequences than banning one person.
 
+Some details about griefing which should mainly apply to survival but can also be used on all other servers:
+- Do not proactively search for griefing and only rely on reports
+- Reports can also be self-reports by which I mean that if you are witnessing it, you can tell the griefer to stop, give them a warning and then escalate from there as usual
+- If someone griefed an area and nobody seems to care, we shouldn't make it a problem **but** we can manually repair the damage if we want to.
+- There is no system or report plugin for griefing. Players have to report it in chat and reach out to a staff member. The reporting player is also required to go to the place where the griefing happened, so we can then go into spectator mode and teleport to them and investigate further.
+- You are also **required** to tell the reporting player the name of the griefer(s). This is mainly to prevent a friend of the reporting player being warned or even (temp) banned while it was just meant jokingly.
+
 ## How do I grant or take the Builder rank?
 Support+ can grant the builder rank to users by using the following command: `/promote builder <user>`
 
@@ -154,6 +161,9 @@ These commands and permissions only apply to the survival server.
   - More details can be found [here](https://modrinth.com/plugin/entitydetection)
 - `/acinfo <user>`
   - Let's you see a user's AngelChest location
+- `/co i`
+  - Puts you into CoreProtect's Inspector Mode
+  - Use [this link](https://modrinth.com/plugin/coreprotect) to find out how to use it and check the "How to use the inspector." section
 
 ### Moderator+
 > [!CAUTION]
