@@ -1,4 +1,5 @@
 **Question: Why is it not a good idea to have any virtual chests of any kind, such as auction houses or virtual inventories?**
+
 Answer: If your server is meant to run for a year or two, so you can potentially even stay on one Minecraft version for the entire lifetime, you can totally look into plugins with virtual chests. If you want to continuously update your server and plugins alongside it, this is a catastrophe waiting to happen.
 
 Imagine the following: You install the plugin FolasVirtualInventories to your server and people start putting in items left and right, eventually you might be looking at hundreds or thousands of items within those virtual inventories. One day the developer decides to no longer develop this plugin and you are now looking at a decision: Either find someone to continue this plugin if it is open source and the license allows it or migrate to another plugin. The very unfortunate part about migrating is that it might not be possible to smoothly go from the old plugin to a new one (my experience has shown that that is almost NEVER the case) and that will upset a lot of your users.
