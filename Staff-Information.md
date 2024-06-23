@@ -22,7 +22,7 @@ This means that admin and owner are meant at the same time.
 ### 1. Player interaction
 You should **always** help new people on the server as much as possible, ask them if they need help, engage with them in any way possible and just be friendly wherever possible. Also don't just try and force yourself onto them, instead ask if you can join them on their journey and give them a hand.
 
-On survival based servers it is advised that you **do not** just pour resources on the new person as that discourages them instead of encouraging them to stay. It's basically making the progress that you're giving them meaningless as they had no chance of building up the same emotional bond to the progress as you have, so please don't do that. Furthermore you should ideally go to them and help them get started or at least talk to them in chat, engage with them, ask them small talk questions and if they want to join your town, if they want to start their own town, if they want help from you and all such questions.
+On survival based servers it is advised that you **do not** just pour resources on the new person as that discourages them instead of encouraging them to stay. It's basically making the progress that you're giving them meaningless as they had no chance of building up the same emotional bond to the progress as you have, so please don't do that. Furthermore you should ideally go to them by using `/tpa <user>` and help them get started or at least talk to them in chat, engage with them, ask them small talk questions and if they want to join your town, if they want to start their own town, if they want help from you and all such questions.
 
 On creative based servers it's obviously helpful to engage with them as well, help them with builds and give constructive feedback. Once again, do not just build them a really pretty house as they'll otherwise feel discouraged.
 
@@ -164,6 +164,8 @@ These commands and permissions only apply to the survival server.
 - `/co i`
   - Puts you into CoreProtect's Inspector Mode
   - Use [this link](https://modrinth.com/plugin/coreprotect) to find out how to use it and check the "How to use the inspector." section
+- `/tpa <user>`
+  - Allows you to request a teleportation to the user. They then have the choice to use '/tpyes' to accept or '/tpno' to deny.
 
 ### Moderator+
 > [!CAUTION]
