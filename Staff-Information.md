@@ -166,6 +166,12 @@ These commands and permissions only apply to the survival server.
   - Use [this link](https://modrinth.com/plugin/coreprotect) to find out how to use it and check the "How to use the inspector." section
 - `/tpa <user>`
   - Allows you to request a teleportation to the user. They then have the choice to use '/tpyes' to accept or '/tpno' to deny.
+- `/back`
+  - Teleports you back to where you came from before you were tpa'ed.
+  - Also technically is affected by any other plugin which allows for teleportation
+- `/bedspawn`
+  - Allows you to teleport back to your bed
+  - Sends you back to spawn instead if you do not have a bed set or it is obstructed
 
 ### Moderator+
 > [!CAUTION]
