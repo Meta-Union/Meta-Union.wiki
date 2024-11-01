@@ -172,6 +172,11 @@ These commands and permissions only apply to the survival server.
 - `/bedspawn`
   - Allows you to teleport back to your bed
   - Sends you back to spawn instead if you do not have a bed set or it is obstructed
+- `/forcepvp <user> <amount of hours>`
+  - Allows you to force PvP on a user for a certain amount of hours
+  - Should only be used on people that misbehave as an alternative to muting or banning them
+- `/pardonpvp <user>`
+  - Allows the user to toggle their PvP again if it has been forced on previously with the command above
 
 ### Moderator+
 > [!CAUTION]
