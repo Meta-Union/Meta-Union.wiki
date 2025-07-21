@@ -1,0 +1,1 @@
+- Ideally, no block or item should be obtainable by two roles
