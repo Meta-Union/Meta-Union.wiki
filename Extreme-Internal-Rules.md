@@ -1,1 +1,3 @@
-- Ideally, no block or item should be obtainable by two roles
+- Ideally, no block, resource or item should be obtainable by two roles. Those resources also include things like vanilla experience. 
+  - The role Miner for example can naturally find raw iron, raw copper, diamonds and coal so no other role should find them.
+  - That then also means Miners should be the only ones finding iron nuggets since they can be crafted into iron ingots.
