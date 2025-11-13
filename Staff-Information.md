@@ -17,6 +17,16 @@ This means that support, moderator, admin and owner are all meant at the same ti
 Example 2: Admin+
 This means that admin and owner are meant at the same time.
 
+# Most important commands
+*Support members can only choose durations up to 6 hours. Moderators+ can pick any amount of time including "perm" for permanent.*
+- `/mute <user> <duration> [reason]` - Example: `/mute Folas1337 6h Insulting others`
+- `/kick <user>` - Kicks a user
+- `/ban <user> <duration> [reason]` - Example: `/ban Folas1337 7d Constantly griefing near towns`
+- `/gm 3` - Puts you into spectator mode
+- `/gm 0` - Put you into survival mode
+- `/tp <user>` - Teleports you to a user
+- `/unmute <user>` and `/unban <user>` unmute and unban a user
+
 # FAQ
 ## What should a staff member do? What is the main task/goal?
 ### 1. Player interaction
