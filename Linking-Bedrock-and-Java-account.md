@@ -1,5 +1,5 @@
 > [!WARNING]
-> Linking Bedrock and Java accounts means the Java account is going to turn into the main account. Advancements, quest progress, the amount of hours you've played, skills, leaderboards, votes etc. will be taken from the **Java Account**. It's like you're erasing your Bedrock account (although things can be reverted)!
+> Linking Bedrock and Java accounts means the Java account is going to turn into the main account. Advancements, quest progress, the amount of hours you've played, skills, leaderboards, money, votes etc. will be taken from the **Java Account**. It's like you're erasing your Bedrock account (although things can be reverted)!
 
 If you read the warning, here's how you link your Bedrock and Java account:
 1. If you have permissions on your Bedrock account (outside of Survival Towny) and you want them transferred, talk to Folas1337 first! This includes the Builder rank, VIP and Staff ranks!
