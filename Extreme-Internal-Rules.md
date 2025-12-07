@@ -1,7 +1,0 @@
-- Ideally, no block, resource or item should be obtainable by two roles. Those resources also include things like vanilla experience. 
-  - The role Miner for example can naturally find raw iron, raw copper and diamonds so no other role should find them.
-  - That then also means Miners should be the only ones finding iron nuggets since they can be crafted into iron ingots and back
-- One role should depend on another and ideally even more so people are inclined to playing with others who can specialize on the things they didn't do much of
-  - The role Alchemist for example should be required to need resources from other roles to make their potions
-- Do not dumb down complex systems
-  - By for example creating a dumbed down arena where mobs can spawn. This will lead to too much overhead and only shift the complexity towards the arena that's being created. Managing how many mobs can spawn and where they should spawn and so on just makes things too complicated for a single person to handle and maintain.
