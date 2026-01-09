@@ -18,7 +18,7 @@ Example 2: Admin+
 This means that admin and owner are meant at the same time.
 
 # Most important commands
-*Support members can only choose durations up to 6 hours. Moderators+ can pick any amount of time including "perm" for permanent.*
+*Support members can only choose durations up to 24 hours. Moderators+ can pick any amount of time including "perm" for permanent.*
 - `/mute <user> <duration> [reason]` - Example: `/mute Folas1337 6h Insulting others`
 - `/kick <user>` - Kicks a user
 - `/ban <user> <duration> [reason]` - Example: `/ban Folas1337 7d Constantly griefing near towns`
@@ -76,13 +76,13 @@ Network Wide technically means they are proxy commands, so no matter what server
 ### Support+
 - `/ban <user> <time> [reason]`
   - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
-  - Time is limited to 6 hours at most
+  - Time is limited to 24 hours at most
   - A reason should always be given and describe in a few words why the action was taken!
 - `/unban <user>`
   - Hopefully self-explanatory
 - `/mute <user> <time> [reason]`
   - Time is written like 6h for 6 hours, 30m for 30 minutes or perm for permanently.
-  - Time is limited to 6 hours at most
+  - Time is limited to 24 hours at most
   - A reason should always be given and describe in a few words why the action was taken!
 - `/unmute <user>`
   - Yup, exactly what you are expecting...
