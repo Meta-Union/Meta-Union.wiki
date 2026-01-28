@@ -1,0 +1,18 @@
+# Commands
+- `/mute Folas1337 --duration 30m`
+  - *Mutes Folas1337 for 30 minutes*
+- `/ban Folas1337 1h Swearing too much` 
+  - *Bans Folas1337 for 1 hour with the reason "Swearing too much"*
+  - *Support can only ban up to 24 hours*
+- `/warn Folas1337 perm Acting suspicious`
+  - *Gives Folas1337 a permanent warning with the reason "Acting suspicious"*
+  - *Folas1337 will see that he was warned if they're online when the command is used.*
+- `/gm 0`
+  - *Puts you into survival mode*
+- `/gm 1`
+  - *Puts you into creative mode*
+  - *Only works on the creative server*
+- `/gm 3`
+  - *Puts you into spectator mode*
+- `/tp Folas1337`
+  - *Teleports you to Folas1337*
