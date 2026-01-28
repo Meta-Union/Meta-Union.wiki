@@ -1,4 +1,3 @@
-# Commands
 - `/mute Folas1337 --duration 30m`
   - *Mutes Folas1337 for 30 minutes*
 - `/ban Folas1337 1h Swearing too much` 
