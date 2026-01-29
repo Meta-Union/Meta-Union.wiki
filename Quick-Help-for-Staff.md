@@ -39,6 +39,8 @@ Some details about griefing which should mainly apply to survival but can also b
   - *Can be used to spectate players for suspicious behavior*
 - `/tp Folas1337`
   - *Teleports you to Folas1337*
+- `/spawn`
+  - *Teleports you back to spawn*
 - `/bedspawn`
   - *Teleports you back to your bed. Works in any dimension*
 - `/town spawn EliteKingdom`
