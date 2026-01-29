@@ -6,7 +6,7 @@ On survival based servers it is advised that you **do not** just pour resources 
 
 On creative based servers it's helpful to engage new players them as well, help them with builds and give constructive feedback. Once again, do not just build them a really pretty house as they'll otherwise feel discouraged.
 
-### 2. Moderation
+## 2. Moderation
 The second task which is equally as important: Keep the server safe, friendly and respectful!
 
 The following actions should be considered in this order: Ignoring, Muting, Kicking, Banning
