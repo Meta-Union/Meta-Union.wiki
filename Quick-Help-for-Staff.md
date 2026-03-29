@@ -26,6 +26,9 @@ Some details about griefing which should mainly apply to survival but can also b
 - `/ban Folas1337 1h Swearing too much` 
   - *Bans Folas1337 for 1 hour with the reason "Swearing too much"*
   - *Support can only ban up to 24 hours*
+- `/alts Folas1337`
+  - *Checks potential alts of Folas1337*
+  - *Helpful when banning players to make sure their alts are banned, too*
 - `/warn Folas1337 perm Acting suspicious`
   - *Gives Folas1337 a permanent warning with the reason "Acting suspicious"*
   - *Folas1337 will see that he was warned if they're online when the command is used.*
