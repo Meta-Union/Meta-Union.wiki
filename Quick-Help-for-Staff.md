@@ -51,7 +51,7 @@ Some details about griefing which should mainly apply to survival but can also b
 - `/back`
   - *Should get you to the location where you were before your last teleportation*
   - *Might not work in some instances*
-- `/co i`
+- `/prism wand inspect`
   - *Turns inspector mode on and off which allows you to right and left click to inspect blocks and see their history*
 
 # Additional information
